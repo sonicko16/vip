@@ -1,21 +1,42 @@
 {
-    "messageid": "bienvenida_update_comunidad",
-    "show": 0,
-    "cancelable": true,
+    "messageid": "promo_nueva_app_v1",
+    "show": 96,
+    "cancelable": false,
     "permadismissible": false,
     "unique": true,
     "tempo": 0,
     "dialogo_remoto": [
         {
+            "tipo": "imagen",
+            "valor": "https://sonicko16.github.io/api/zeuscast-banner-v2.jpg"
+        },
+        {
             "tipo": "texto",
             "formato": "markdown",
-            "valor": "### 🎉 ¡Actualización Exitosa!\n\nGracias por usar **Film App**. Hemos optimizado la aplicación para ofrecerte horas y horas del mejor entretenimiento. 🍿\n\n¿Quieres pedir una película, enterarte de los estrenos o simplemente charlar? ¡Te esperamos en nuestro grupo oficial!"
+            "valor": "**Nueva alternativa a WVC, sin tocar tu TV.**"
+        },
+        {
+            "tipo": "texto",
+            "formato": "plano",
+            "valor": "✅ Integración automática con Film (al instalarla, \"Ver en TV\" cambia a Zeus)\n✅ Chromecast, Roku y DLNA\n✅ Conecta por código a WVC en tu TV\n✅ Envía videos de cualquier web y formato\n✅ Control total desde tu teléfono"
+        },
+        {
+            "tipo": "texto",
+            "formato": "markdown",
+            "valor": "⭐ *+1.000 descargas en Google Play*"
         },
         {
             "tipo": "boton",
-            "texto": "Grupo de Soporte ",
+            "texto": "⬇️ Instalar en Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.dclteam.zeuscastapp",
+            "color_fondo": "#0a81ff",
+            "color_texto": "#FFFFFF"
+        },
+        {
+            "tipo": "boton",
+            "texto": "Grupo de soporte",
             "url": "https://t.me/FilmAppOficial",
-            "color_fondo": "#2CA5E0",
+            "color_fondo": "#616161",
             "color_texto": "#FFFFFF"
         }
     ]
